@@ -1,7 +1,6 @@
 # DSA3101
 ## AI-Powered Knowledge Graph Generation from Enterprise Content Management Systems
 
-INSTRUCTIONS:
 ### 1.⁠ ⁠Home Page
 ○ Project overview and objectives
 ○ Team members and their roles
