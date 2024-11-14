@@ -2,28 +2,28 @@
 ## AI-Powered Knowledge Graph Generation from Enterprise Content Management Systems
 
 ### 1.⁠ ⁠Home Page
-#### * Project overview and objectives
-#### * Team members and their roles
-#### * Quick links to key sections
+#### - Project overview and objectives
+#### - Team members and their roles
+#### - Quick links to key sections
 
 ### 2.⁠ ⁠Business Understanding
-#### * Detailed description of the business problem
-#### * Key stakeholders and their needs
-#### * Success criteria for the project
+#### - Detailed description of the business problem
+#### - Key stakeholders and their needs
+#### - Success criteria for the project
 
 ### 3.⁠ ⁠Data
-#### * Data sources and collection methods
-#### * Data dictionary
-#### * Initial data exploration findings
-#### * Data quality assessment
+#### - Data sources and collection methods
+#### - Data dictionary
+#### - Initial data exploration findings
+#### - Data quality assessment
 #### Understanding
-#### * Data cleaning processes
-#### * Feature engineering techniques
-#### * SQL queries used for data transformation (with explanations)
-#### * Final dataset structure
+#### - Data cleaning processes
+#### - Feature engineering techniques
+#### - SQL queries used for data transformation (with explanations)
+#### - Final dataset structure
 
 ### 5.⁠ ⁠Modeling
-#### * Modeling techniques considered
+#### - Modeling techniques considered
 
 **Mistral:**
 
@@ -33,7 +33,7 @@
 
 <img width="419" alt="Screenshot 2024-11-14 at 12 26 47 PM" src="https://github.com/user-attachments/assets/31cdf343-7ee9-434e-bd61-a1464b890c23">
 
-#### * Model selection criteria
+#### - Model selection criteria
 Selecting a model for entity and relationship extraction, especially with unstructured and messy data, involves evaluating several key criteria to ensure that the model is effective, scalable, and suitable for the specific use case. Here are some primary criteria to consider:
 
 1. Accuracy and Precision in Entity and Relationship Extraction
@@ -97,7 +97,7 @@ Training and Maintenance Costs: Consider computational and human resources requi
 
 Support and Documentation: Reliable support and thorough documentation are helpful, particularly if complex configuration or customization is required.
 
-#### * Detailed description of the chosen model(s)
+#### - Detailed description of the chosen model(s)
 
 In this project, Mistral and Llava were considered as the primary models for entity and relationship extraction within an enterprise content management (ECM) system, each offering unique strengths that align with the goal of building a robust, scalable knowledge graph. Below is a detailed description of each model’s architecture, design, and their specific roles in this context.
 
@@ -133,7 +133,7 @@ Both Mistral and Llava offer complementary features that align well with the pro
 
 We ultimately went with Mistral for its ability to parse unstructured data with resilience to noise and ambiguities, making it a strong candidate for handling varied ECM data types.
 
-#### * Model performance metrics and interpretation
+#### - Model performance metrics and interpretation
 
 **Mistral**
 
@@ -187,7 +187,7 @@ Resource Efficiency: A model that balances accuracy with efficiency in distribut
 Consistency: If a model like Llava shows better entity disambiguation, it may be preferred for complex, ambiguity-prone data.
 
 ### 6.⁠ ⁠Evaluation
-#### * Evaluation of model performance against business objectives
+#### - Evaluation of model performance against business objectives
 
 1. Business Objectives and Success Criteria
 
@@ -236,7 +236,7 @@ Maintainability and Verification: Mistral lacks built-in mechanisms for automate
 Utility in Analytics and Decision-Making: Mistral’s clustering capabilities help in organizing ECM data into broader domains, which can aid business functions like customer segmentation, trend analysis, and compliance.
 Limitations in Depth of Insights: While useful for high-level segmentation, Mistral may need further fine-tuning or model augmentation to yield actionable, granular insights. For example, finer entity disambiguation or detailed relationship attributes might require a hybrid model or additional tools.
 
-#### * Suggestions for model improvements
+#### - Suggestions for model improvements
 
 Model Optimization: Consider augmenting Mistral with a framework like GraphRAG for improved relationship extraction, automated verification, and deeper relationship clarity within the knowledge graph.
 
@@ -277,46 +277,46 @@ Solution: Leverage GraphRAG’s adaptability to integrate a reinforcement learni
 By implementing these improvements, Mistral can better support the complexities of ECM data and knowledge graph needs, enhancing its robustness, accuracy, and overall business value.
 
 ### 7.⁠ ⁠Deployment
-#### * API documentation
+#### - API documentation
 ■ Endpoints
 ■ Request/response formats
 ■ Usage examples
-#### * Instructions for running the Docker container
-#### * Monitoring and maintenance considerations
+#### - Instructions for running the Docker container
+#### - Monitoring and maintenance considerations
 
 ### 8.⁠ ⁠Technical Implementation
-#### * Repository structure
-#### * Setup instructions
-#### * Dependency management
+#### - Repository structure
+#### - Setup instructions
+#### - Dependency management
 #### Preparation
-#### * Code style guide adherence
+#### - Code style guide adherence
 
 ### 9.⁠ ⁠Analytical Findings
-#### * Key insights from the data analysis
-#### * Visualizations and their interpretations
-#### * Answers to the business questions
+#### - Key insights from the data analysis
+#### - Visualizations and their interpretations
+#### - Answers to the business questions
 
 ### 10.⁠ ⁠Recommendations
-#### * Prioritized list of recommendations
-#### * Implementation roadmap
-#### * Expected impact of each recommendation
+#### - Prioritized list of recommendations
+#### - Implementation roadmap
+#### - Expected impact of each recommendation
 
 ### 11.⁠ ⁠Future Work
-#### * Areas for further research
-#### * Potential enhancements to the current solution
+#### - Areas for further research
+#### - Potential enhancements to the current solution
 
 ### 12.⁠ ⁠Lessons Learned
-#### * Challenges faced and how they were overcome
-#### * Insights gained during the project
-#### * Reflections on the team's approach and process
+#### - Challenges faced and how they were overcome
+#### - Insights gained during the project
+#### - Reflections on the team's approach and process
 
 ### 13.⁠ ⁠References
-#### * Citations for any external sources used
-#### * Links to relevant documentation or research papers
+#### - Citations for any external sources used
+#### - Links to relevant documentation or research papers
 
 ### 14.⁠ ⁠Appendices
-#### * Any additional information that doesn't fit into the main sections
-#### * Detailed technical explanations or proofs, if necessary
+#### - Any additional information that doesn't fit into the main sections
+#### - Detailed technical explanations or proofs, if necessary
 
 Guidelines for the Wiki:
 ● Use clear, concise language appropriate for both technical and non-technical readers
