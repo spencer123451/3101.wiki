@@ -33,9 +33,6 @@
 
 <img width="419" alt="Screenshot 2024-11-14 at 12 26 47 PM" src="https://github.com/user-attachments/assets/31cdf343-7ee9-434e-bd61-a1464b890c23">
 
-
-INSERT IMAGES OF GRAPHS
-
 #### * Model selection criteria
 Selecting a model for entity and relationship extraction, especially with unstructured and messy data, involves evaluating several key criteria to ensure that the model is effective, scalable, and suitable for the specific use case. Here are some primary criteria to consider:
 
@@ -78,7 +75,7 @@ Consistency in Relationship Mapping: The model should ensure that relationships 
 
 7. Evaluation and Interpretability Metrics
 
-Evaluation Metrics: In addition to standard accuracy metrics, use domain-specific metrics like modularity, density, and assortativity if building a knowledge graph. Embedding-based metrics like cosine similarity or semantic similarity scores (e.g., BERTScore) can measure relevance in relationship extraction.
+Evaluation Metrics: In addition to standard accuracy metrics, domain-specific metrics like modularity, density, and assortativity can be used if building a knowledge graph. Embedding-based metrics like cosine similarity or semantic similarity scores (e.g., BERTScore) can measure relevance in relationship extraction.
 
 Interpretability: Models that provide interpretable outputs help validate results and ensure that entities and relationships are logically coherent and transparent to users.
 
@@ -102,17 +99,39 @@ Support and Documentation: Reliable support and thorough documentation are helpf
 
 #### * Detailed description of the chosen model(s)
 
+In this project, Mistral and Llava were considered as the primary models for entity and relationship extraction within an enterprise content management (ECM) system, each offering unique strengths that align with the goal of building a robust, scalable knowledge graph. Below is a detailed description of each model’s architecture, design, and their specific roles in this context.
+
 **Mistral**
 
-Modularity Score (0.982 for Mistral): Mistral’s high modularity score indicates its strong performance in organizing entities into well-defined communities. This suggests that Mistral is quite good at distinguishing distinct clusters or themes in the relationships among entities, which is especially helpful when working with unstructured, messy data where underlying connections might not be immediately apparent.
+Mistral is a specialized language model from the Mistral AI family, designed for tasks involving structured and unstructured data extraction, semantic understanding, and contextual relevance. It has been optimized for handling diverse and messy data formats typical of ECM systems, such as textual documents, databases, and other data storage systems. Mistral’s architecture is built upon advancements in transformer-based language models, which allow it to capture long-range dependencies and nuanced relationships in large text corpora. This architecture enables Mistral to understand complex patterns and infer meaning across documents with minimal preprocessing, making it well-suited for the extraction of entities and relationships from unstructured data.
 
-Clustering Coefficient (0.0176 for Mistral): Although Mistral's clustering coefficient is lower than Llava's, clustering coefficient measures local density around nodes, not global separation into communities. Lower local clustering may be less critical in scenarios where distinct clusters or communities are more valuable than close-knit small groups. In a messy dataset, global coherence (as indicated by modularity) can be more important than local clustering.
+Key Features:
 
-Average Degree Centrality and Density: Both metrics are on the lower side for Mistral (0.000371). This reflects that Mistral's graph is more sparsely connected, which could imply it’s filtering out unnecessary connections, focusing more on significant relationships rather than noise. For unstructured data, a sparse graph can prevent overwhelming users with excessive connections and instead highlight core relationships.
+Contextual Semantic Understanding: Mistral leverages transformer-based embeddings, which allow it to capture the context and semantic relationships between words and phrases, even if they are not in proximity. This ability is essential for identifying relationships in ECM data where related entities might not be explicitly connected within a single document.
 
-Assortativity (0.0963 for Mistral): Positive assortativity means Mistral’s graph has a slight tendency for similar nodes to be connected, which is beneficial in relationship extraction for messy data, as it suggests a natural grouping of similar entities. This can help identify dominant relationship patterns and facilitate easier grouping of entities in the knowledge graph.
+Adaptability to Noisy Data: ECM data often contain inconsistencies and ambiguities, such as varied formats, terminologies, and styles. Mistral’s training on diverse datasets has made it resilient to these inconsistencies, improving its performance on messy data. It can handle ambiguities effectively by making context-aware predictions, which aids in resolving conflicting information when constructing a knowledge graph.
 
-In summary, Mistral appears well-suited for identifying key relationships and distinct communities in messy data. Its strong modularity and positive assortativity suggest it provides structured insights into the data’s organization, though it may trade off some degree of local clustering. This balance seems appropriate for high-level relationship extraction and organizing unstructured data into a manageable format.
+Embedding-based Similarity Scoring: Mistral uses advanced embedding techniques that capture semantic similarity, as reflected in its moderate cosine similarity and high BERTScore F1 scores when evaluated against ground truth. This embedding-based similarity scoring enables Mistral to produce outputs that align semantically with the expected relationships, even if exact wording differs.
+
+Scalability for Large-Scale Knowledge Graphs: Mistral’s transformer model scales efficiently, meaning it can process large volumes of data without compromising speed. This scalability is beneficial when integrating data into a comprehensive knowledge graph that must remain up-to-date and accurate for enterprise use.
+
+**Llava**
+
+Llava is an advanced natural language understanding (NLU) model primarily designed to assist with structured data extraction, ontology alignment, and structured relationship representation in knowledge graphs. Llava is particularly adept at maintaining coherence within knowledge structures, allowing it to effectively connect and contextualize data points, which is essential for maintaining consistency within a knowledge graph.
+
+Key Features:
+
+Precision in Structured Relationship Representation: Llava is engineered to excel in structured environments, such as databases and pre-annotated datasets, where relationships are defined with clear parameters. It can effectively parse and organize data to maintain structure and consistency across the knowledge graph, which aids in entity alignment and disambiguation.
+
+Ontology and Taxonomy Alignment: Llava has capabilities for aligning entities with predefined ontologies or taxonomies, which is useful for enterprise systems that require a standardized representation of terms and relationships. This alignment ensures consistency in data representation, especially in ECM contexts with varying terminologies across departments or data sources.
+
+High Degree of Precision in Data Mapping: Compared to Mistral, Llava focuses on precision, which enables it to handle entities with specific roles and relationships in the knowledge graph. This precision is essential for knowledge verification processes, where the accuracy of relationships directly impacts the utility of the knowledge graph.
+
+Performance with High-density Relationship Extraction: Llava’s strength lies in handling dense, well-defined relationships, making it suitable for structured queries and scenarios where exact matches are critical. Its performance in the project reflects these capabilities, with notable clustering coefficient and degree centrality scores that highlight its robustness in maintaining densely connected nodes.
+
+Both Mistral and Llava offer complementary features that align well with the project’s objectives.
+
+We ultimately went with Mistral for its ability to parse unstructured data with resilience to noise and ambiguities, making it a strong candidate for handling varied ECM data types.
 
 #### * Model performance metrics and interpretation
 
@@ -128,6 +147,38 @@ Density | 0.000371 | 0.002030
 Assortativity | 0.0963 | -0.004536
 
 </b>
+
+Modularity Score (0.982 for Mistral): Mistral’s high modularity score indicates its strong performance in organizing entities into well-defined communities. This suggests that Mistral is quite good at distinguishing distinct clusters or themes in the relationships among entities, which is especially helpful when working with unstructured, messy data where underlying connections might not be immediately apparent.
+
+Clustering Coefficient (0.0176 for Mistral): Although Mistral's clustering coefficient is lower than Llava's, clustering coefficient measures local density around nodes, not global separation into communities. Lower local clustering may be less critical in scenarios where distinct clusters or communities are more valuable than close-knit small groups. In a messy dataset, global coherence (as indicated by modularity) can be more important than local clustering.
+
+Average Degree Centrality and Density: Both metrics are on the lower side for Mistral (0.000371). This reflects that Mistral's graph is more sparsely connected, which could imply it’s filtering out unnecessary connections, focusing more on significant relationships rather than noise. For unstructured data, a sparse graph can prevent overwhelming users with excessive connections and instead highlight core relationships.
+
+Assortativity (0.0963 for Mistral): Positive assortativity means Mistral’s graph has a slight tendency for similar nodes to be connected, which is beneficial in relationship extraction for messy data, as it suggests a natural grouping of similar entities. This can help identify dominant relationship patterns and facilitate easier grouping of entities in the knowledge graph.
+
+Thus, Mistral appears well-suited for identifying key relationships and distinct communities in messy data. Its strong modularity and positive assortativity suggest it provides structured insights into the data’s organization, though it may trade off some degree of local clustering. This balance seems appropriate for high-level relationship extraction and organizing unstructured data into a manageable format.
+
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-83cece6a-7fff-b3c6-849d-11c47e386b59">
+Metric | Mistral
+-- | --
+Cosine Similarity (Embeddings) | 0.4095
+Cosine Similarity (TF-IDF) | 0.1072
+Jaccard Similarity | 0.069
+BERTScore F1 | 0.7807
+
+</b>
+
+The evaluation of Mistral’s output against ground truth data is assessed using several similarity metrics: Cosine Similarity (Embeddings), Cosine Similarity (TF-IDF), Jaccard Similarity, and BERTScore F1. Each metric provides unique insights into how closely Mistral’s generated responses align with the expected information.
+
+Firstly, the Cosine Similarity (Embeddings) score is 0.4095. This score is derived by measuring the angle between sentence embeddings generated by Sentence Transformers, capturing the semantic similarity between the generated answer and ground truth. A moderate score of 0.4095 suggests that, while there is some semantic overlap, there are still noticeable differences. This implies that Mistral’s answer shares some underlying thematic content with the ground truth but differs in certain details or phrasing.
+
+In contrast, the Cosine Similarity (TF-IDF) score is significantly lower at 0.1072. This metric focuses on word-level similarities, calculated by weighing terms based on their frequency across the dataset (term frequency-inverse document frequency). The low score indicates limited word overlap between Mistral’s response and the ground truth, highlighting that Mistral may be using a different vocabulary or specific terms than those in the reference, thus reflecting a more abstract or paraphrased representation rather than verbatim similarity.
+
+Similarly, Jaccard Similarity also yields a low score of 0.069, indicating very limited overlap of unique words between Mistral’s response and the ground truth. This metric specifically measures the set-based similarity of unique words, and the low score underscores minimal word overlap. This low similarity can reflect a high degree of rephrasing or alternative word choices in Mistral’s output.
+
+Despite the low overlap scores from TF-IDF and Jaccard, the BERTScore F1 score is relatively high at 0.7807. This metric uses BERT embeddings, capturing context and word-level semantic relationships rather than mere word matching. A BERTScore F1 score of 0.7807 indicates a strong semantic alignment between Mistral’s generated answer and the ground truth, showing that Mistral effectively captures the meaning even if the exact wording differs. This suggests that Mistral can produce contextually accurate responses, aligning with the ground truth in meaning, which is promising for complex and nuanced information extraction tasks.
+
+In summary, these metrics together suggest that Mistral is reasonably effective in capturing semantic meaning (as evidenced by the higher BERTScore F1) but tends to diverge from the ground truth in specific word choices and vocabulary (as seen in the lower Cosine TF-IDF and Jaccard Similarity scores). This evaluation illustrates Mistral’s potential for generating contextually relevant information, albeit with opportunities for improving precision in word choice to enhance surface-level similarity alongside semantic alignment.
 
 Community Detection: Mistral's higher modularity may make it preferable for distinguishing communities in noisy data.
 
