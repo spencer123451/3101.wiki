@@ -7,12 +7,12 @@ INSTRUCTIONS:
 ○ Team members and their roles
 ○ Quick links to key sections
 
-###  2.⁠ ⁠Business Understanding
+### 2.⁠ ⁠Business Understanding
 ○ Detailed description of the business problem
 ○ Key stakeholders and their needs
 ○ Success criteria for the project
 
-###  3.⁠ ⁠Data
+### 3.⁠ ⁠Data
 ○ Data sources and collection methods
 ○ Data dictionary
 ○ Initial data exploration findings
@@ -23,18 +23,18 @@ Understanding
 ○ SQL queries used for data transformation (with explanations)
 ○ Final dataset structure
 
-###  5.⁠ ⁠Modeling
+### 5.⁠ ⁠Modeling
 ○ Modeling techniques considered
 ○ Model selection criteria
 ○ Detailed description of the chosen model(s)
 ○ Model performance metrics and interpretation
 
-###  6.⁠ ⁠Evaluation
+### 6.⁠ ⁠Evaluation
 ○ Evaluation of model performance against business objectives
 ○ Limitations of the current approach
 ○ Suggestions for model improvements
 
-###  7.⁠ ⁠Deployment
+### 7.⁠ ⁠Deployment
 ○ API documentation
 ■ Endpoints
 ■ Request/response formats
@@ -42,14 +42,14 @@ Understanding
 ○ Instructions for running the Docker container
 ○ Monitoring and maintenance considerations
 
-###  8.⁠ ⁠Technical Implementation
+### 8.⁠ ⁠Technical Implementation
 ○ Repository structure
 ○ Setup instructions
 ○ Dependency management
 Preparation
 ○ Code style guide adherence
 
-###  9.⁠ ⁠Analytical Findings
+### 9.⁠ ⁠Analytical Findings
 ○ Key insights from the data analysis
 ○ Visualizations and their interpretations
 ○ Answers to the business questions
