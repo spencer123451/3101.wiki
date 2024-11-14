@@ -29,6 +29,21 @@ Identify Connections Between Data Points: ECM systems contain many interconnecte
 Organize, Visualize, and Query Findings: Once entities and relationships are extracted, the next step is to structure this information into a knowledge graph, allowing users to view, query, and interact with the data more effectively. The knowledge graph will offer a visual representation of how different data points are related and provide powerful tools for querying and analysis.
 
 #### - Team members and their roles
+
+Chaeyeon Lee: 
+
+Seongyeon Son: 
+
+Lam Jian Yi Eugene: 
+
+Lim Zi Jun Spencer: 
+
+Toh Li Hwa: 
+
+Goh Jun Tong Samantha: 
+
+Yu Wen Chen
+
 #### - Quick links to key sections
 
 Please refer to the sidebar on the right side of the page to direct you to the key sections.
