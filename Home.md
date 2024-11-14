@@ -31,6 +31,17 @@ Understanding
 
 ### 6.⁠ ⁠Evaluation
 ○ Evaluation of model performance against business objectives
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-9b1902e9-7fff-ed7b-68c7-171a58979f42">
+Metric | Mistral | Llava
+-- | -- | --
+Modularity score | 0.982 | 0.785000
+Clustering coefficient | 0.0176 | 0.024288
+Average degree centrality | 0.000371 | 0.002030
+Density | 0.000371 | 0.002030
+Assortativity | 0.0963 | -0.004536
+
+</b>
+
 ○ Limitations of the current approach
 ○ Suggestions for model improvements
 
