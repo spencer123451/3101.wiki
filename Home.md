@@ -26,6 +26,16 @@ Understanding
 ### 5.⁠ ⁠Modeling
 ○ Modeling techniques considered
 
+**Mistral:**
+
+<img width="475" alt="Screenshot 2024-11-14 at 12 26 00 PM" src="https://github.com/user-attachments/assets/95be83b2-7eb7-4852-b001-c1d319e4c0d2">
+
+**Llava:**
+
+<img width="419" alt="Screenshot 2024-11-14 at 12 26 47 PM" src="https://github.com/user-attachments/assets/31cdf343-7ee9-434e-bd61-a1464b890c23">
+
+
+INSERT IMAGES OF GRAPHS
 
 ○ Model selection criteria
 Selecting a model for entity and relationship extraction, especially with unstructured and messy data, involves evaluating several key criteria to ensure that the model is effective, scalable, and suitable for the specific use case. Here are some primary criteria to consider:
